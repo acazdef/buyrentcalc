@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 250 250 250;
+  --card: 255 255 255;
+  --muted: 245 245 245;
+  --text: 15 23 42; /* slate-900 */
+}
+
+html, body {
+  height: 100%;
+  background-color: rgb(var(--bg));
+  color: rgb(var(--text));
+}
+
+.container-px {
+  @apply px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply rounded-2xl bg-white shadow-lg ring-1 ring-black/5;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-slate-200;
+}
+
+.label {
+  @apply mb-1 block text-sm font-medium text-slate-700;
+}
+
+.help {
+  @apply text-xs text-slate-500;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm font-medium shadow-sm hover:bg-slate-50 active:scale-[0.99];
+}
